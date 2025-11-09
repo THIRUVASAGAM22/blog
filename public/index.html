@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anonymous Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="blog-container"></div>
+
+  <div id="load-more-section">
+    <button id="load-more-btn">Load More</button>
+  </div>
+
+  <div id="post-section">
+    <textarea id="post-content" placeholder="Write your thoughts..."></textarea>
+    <button id="post-btn">Post</button>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="edit-modal" class="modal">
+    <div class="modal-content">
+      <textarea id="edit-content"></textarea>
+      <div class="modal-actions">
+        <button id="save-edit">Save</button>
+        <button id="cancel-edit">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
